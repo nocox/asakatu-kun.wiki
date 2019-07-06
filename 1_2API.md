@@ -50,7 +50,6 @@ ex)
     "userId": 1,
     "userName": "asakatu-kun",
     "email": "asa@gmail.com",
-    "passeord": "123456789",
     "displayName": "朝活くん",
     "imagePath": "https://avatars0.githubusercontent.com/u/50159106",
     "createdEvent": true
