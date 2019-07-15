@@ -60,6 +60,25 @@ ex)
 PUTで更新、DELETEで削除できます。(モックは生えてません)
 
 * ログイン周り  
+
+* ``/user_registration`` POST ... ユーザ登録
+
+投げる例)
+```
+curl -X POST -H "Content-Type: application/json" -d '{"username":"tester7", "password":"aabbcc2aaaaaaa", "displayName":"abc", "email":"aaa@bbbb.com", "passwordConfirm":"aabbcc2aaaaaaa"}' -i localhost:8080/user_registration
+```
+
+返ってくる例)
+```
+{
+  "data":{
+    "message":"success",
+    "username":"tester7"
+  },
+  "status":200
+}
+```
+
 使用ライブラリによるため、WIP
 
 ### Event関連
