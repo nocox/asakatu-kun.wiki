@@ -65,7 +65,7 @@ PUTで更新、DELETEで削除できます。(モックは生えてません)
 
 投げる例)
 ```
-curl -X POST -H "Content-Type: application/json" -d '{"username":"tester7", "password":"aabbcc2aaaaaaa", "displayName":"abc", "email":"aaa@bbbb.com", "passwordConfirm":"aabbcc2aaaaaaa"}' -i localhost:8080/user_registration
+curl -X POST -H "Content-Type: application/json" -d '{"username":"user1", "password":"password", "displayName":"abc", "email":"user1@user.com", "passwordConfirm":"password"}' -i localhost:8080/user_registration
 ```
 
 返ってくる例)
@@ -79,7 +79,17 @@ curl -X POST -H "Content-Type: application/json" -d '{"username":"tester7", "pas
 }
 ```
 
-使用ライブラリによるため、WIP
+* ``/login`` POST ... ユーザログイン
+
+投げる例)
+```
+curl -i -c cookie.txt -X POST -H "Content-Type: application/x-www-form-urlencoded" -d "username=user1" -d "password=password" "http://localhost:8080/login"
+```
+以後は
+```
+curl -i -b cookie.txt "http://localhost:8080/events
+```
+みたいな感じでcookieを使ってアクセス出来る
 
 ### Event関連
 * ``/events`` GET ... イベントの一覧  
