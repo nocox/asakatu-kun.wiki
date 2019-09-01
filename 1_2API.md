@@ -220,3 +220,29 @@ ex)
 }
 ```
 PUTでステータス更新、DELETEで参加取り消しが出来ます(モックは生えてません)
+
+* ``/event/{eventId}/joinevents`` GET ... 自分が参加しているイベント一覧  
+ex)  
+```
+{
+  "status":200, 
+  "data":{
+    "message":"success",
+    "eventsList":[
+        {
+        "designDate":"月曜日 9:00 〜 12:00",
+        "event":{
+          "id":1,
+          "startDate":"2019-07-01T00:00:00.000+0000",
+          "duration":3,
+          "address":"東京都渋谷区1-2-3",
+          "seatInfo":"入り口の近く",
+          "eventStatus":"progress",
+          "createdAt":"2019-09-01T03:10:50.000+0000",
+          "updatedAt":"2019-09-01T03:10:50.000+0000"
+        }
+      }
+    ]
+  }
+}
+```
